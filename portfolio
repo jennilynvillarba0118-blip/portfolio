@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jennilyn Naguit | Freelance Virtual Assistant</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #f9f9f9;
+    }
+    header {
+      background: #1f2933;
+      color: #fff;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      margin-top: 10px;
+      font-size: 1.1rem;
+      color: #cbd5e1;
+    }
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 60px 20px;
+      background: #fff;
+      margin-bottom: 20px;
+      border-radius: 6px;
+    }
+    h2 {
+      margin-top: 0;
+      color: #1f2933;
+      border-bottom: 2px solid #e5e7eb;
+      padding-bottom: 10px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    .services, .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+    .card {
+      background: #f3f4f6;
+      padding: 20px;
+      border-radius: 6px;
+    }
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      background: #1f2933;
+      color: #cbd5e1;
+    }
+    .contact {
+      font-size: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Jennilyn Naguit</h1>
+  <p>Freelance Virtual Assistant | Operations & Admin Specialist | Customer Support Expert</p>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <p>
+    I am a highly experienced Freelance Virtual Assistant and Operations Support Specialist with over 9 years of experience supporting Australian and New Zealand clients. I specialize in administrative support, operations management, customer service, debt recovery, and CRM management. I am reliable, detail-oriented, and committed to helping businesses run smoothly.
+  </p>
+</section>
+
+<section>
+  <h2>Services</h2>
+  <div class="services">
+    <div class="card">Virtual & Executive Assistance</div>
+    <div class="card">Administrative & Operations Support</div>
+    <div class="card">Customer Service & Client Relations</div>
+    <div class="card">Debt Recovery & Skip Tracing</div>
+    <div class="card">CRM Management & Data Entry</div>
+    <div class="card">Scheduling, Quotes & Invoicing</div>
+  </div>
+</section>
+
+<section>
+  <h2>Skills & Tools</h2>
+  <div class="skills">
+    <div class="card">Microsoft Office (Word, Excel, Outlook)</div>
+    <div class="card">CRM Systems & Active Campaign</div>
+    <div class="card">Email, Phone, SMS & Chat Support</div>
+    <div class="card">Reporting & Documentation</div>
+    <div class="card">Calendar & Schedule Management</div>
+    <div class="card">Insurance Claims Support</div>
+  </div>
+</section>
+
+<section>
+  <h2>Professional Experience</h2>
+  <ul>
+    <li><strong>General Administrator</strong> – New Zealand Build Group (2023–2024)</li>
+    <li><strong>Operations Officer</strong> – Clean Abilities (2021–2023)</li>
+    <li><strong>Virtual Assistant / Debt Collector / Quality Analyst</strong> – Nova Team Solutions (2019–2023)</li>
+    <li><strong>Executive Assistant</strong> – Cloudstaff (2017–2019)</li>
+    <li><strong>Quality Analyst / Email Support</strong> – Shore 360 (2016–2017)</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <p>Republic Central Colleges – Secondary Graduate</p>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p class="contact">
+    📧 Email: Jennilyn.villarba0118@gmail.com<br />
+    📱 Phone: 0936 540 4179<br />
+    🌍 Available for Remote & Freelance Work
+  </p>
+</section>
+
+<footer>
+  <p>© 2025 Jennilyn Naguit | Freelance Virtual Assistant</p>
+</footer>
+
+</body>
+</html>
